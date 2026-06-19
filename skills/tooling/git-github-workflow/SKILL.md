@@ -33,7 +33,7 @@ The issue should state:
 
 ## Branch And Commit Standard
 
-- Use a descriptive branch name such as `codex/issue-12-generalize-skills`.
+- Use a descriptive branch name such as `issue-12-generalize-skills`.
 - Keep commits logically scoped.
 - Mention the issue number in the commit or PR when useful.
 - Do not stage unrelated local files.

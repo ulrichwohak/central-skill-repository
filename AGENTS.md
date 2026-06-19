@@ -1,7 +1,7 @@
 # Agent Harness
 
-Use this repository as the central bank of reusable best-practice agent skills for research and
-technical projects.
+Use this repository as the central bank of reusable best-practice agent skills for research
+projects.
 
 Start with `README.md` to understand the repository purpose. Then browse the categorized skill
 folders and copy only the relevant skills into a project-specific agent setup.
