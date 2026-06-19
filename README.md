@@ -18,3 +18,8 @@ Skills live under `skills/`, grouped by research function:
 - `skills/tooling`: Makefile, Julia, testing, commit, and Git/GitHub workflow conventions.
 
 See `skills/catalog.md` for the full categorized inventory.
+
+## Notable Workflow Skills
+
+- `skills/research-workflow/reproducible-pipeline`: use for rebuildable research pipelines, data provenance, run metadata, and artifact handoff standards.
+- `skills/tooling/git-github-workflow`: use for issue-first agent work with short-lived branches, scoped commits, pushes, and structured pull request descriptions.
