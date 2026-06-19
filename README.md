@@ -1,6 +1,6 @@
 # central-skill-repository
 
-This repository is a collection of reusable agent skills for research and technical work. Skills should encode general best-practice procedure, not assumptions from one project, one folder layout, or one local workflow. Use them as starting points when setting up new projects, and adapt only the project harness around them.
+This repository is a collection of reusable agent skills for research workflows. Skills should encode general best-practice procedure, not assumptions from one project, one folder layout, or one local workflow. Use them as starting points when setting up research projects, and adapt only the project harness around them.
 
 ## Harness Files
 
